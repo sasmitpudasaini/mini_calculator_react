@@ -41,10 +41,10 @@ function App() {
     let result = 0;
 
     switch (operator) {
-      case '+': result = num1 + num2; break;
-      case '-': result = num1 - num2; break;
-      case '*': result = num1 * num2; break;
-      case '/': result = num1 / num2; break;
+      case '+': result = num1+num2; break;
+      case '-': result = num1-num2; break;
+      case '*': result = num1*num2; break;
+      case '/': result = num1/num2; break;
       default: return;
     }
 
@@ -64,9 +64,9 @@ function App() {
 
       <div className="buttons-grid">
         <button onClick={clearScreen} className="btn-clear">C</button>
-        <button onClick={() => pressOperator('/')}>/</button>
-        <button onClick={() => pressOperator('*')}>*</button>
-        <button onClick={() => pressOperator('-')}>-</button>
+        <button onClick={() => pressOperator('/' )}>/</button>
+        <button onClick={() => pressOperator('*' )}>*</button>
+        <button onClick={() => pressOperator('-' )}>-</button>
         
         <button onClick={() => pressNum(7)}>7</button>
         <button onClick={() => pressNum(8)}>8</button>
